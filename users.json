@@ -1,0 +1,17 @@
+{
+  "irinateb49@gmail.com": {
+    "name": "Ирина",
+    "password_hash": "7e7d61d87cd3dc8543c7ca792140b3655c4943d35aa1925553c0ad1d56f38687",
+    "salt": "646a0fe22e1cdbf2e0c104d07fc5001b"
+  },
+  "irinateb49@mail.com": {
+    "name": "Ирина",
+    "password_hash": "e944b47493254c230be41249c9b41c200a6e60937c6d4e8569edee77e6da3475",
+    "salt": "2539c34857813ac0f875e747433f5e8a"
+  },
+  "ejnfj@yandex.ru": {
+    "name": "Алина",
+    "password_hash": "57b1a7d159711ccfaf7181b2b1516f6005f5e7b7acfb0f058e0117fc6c2a2ac0",
+    "salt": "5fc4181f177ef310dc439637b285fa17"
+  }
+}

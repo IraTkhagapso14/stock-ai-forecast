@@ -1,0 +1,44 @@
+[
+  {
+    "secid": "SBER",
+    "quantity": 2,
+    "buy_price": 320.39,
+    "buy_date": "2026-05-09",
+    "comment": ""
+  },
+  {
+    "secid": "LKOH",
+    "quantity": 2,
+    "buy_price": 5156.0,
+    "buy_date": "2026-05-09",
+    "comment": ""
+  },
+  {
+    "secid": "ROSN",
+    "quantity": 6,
+    "buy_price": 407.0,
+    "buy_date": "2026-05-09",
+    "comment": ""
+  },
+  {
+    "secid": "YDEX",
+    "quantity": 9,
+    "buy_price": 4042.5,
+    "buy_date": "2026-05-09",
+    "comment": ""
+  },
+  {
+    "secid": "TATN",
+    "quantity": 8,
+    "buy_price": 603.7,
+    "buy_date": "2026-05-17",
+    "comment": ""
+  },
+  {
+    "secid": "NVTK",
+    "quantity": 8,
+    "buy_price": 1133.5,
+    "buy_date": "2026-05-17",
+    "comment": ""
+  }
+]

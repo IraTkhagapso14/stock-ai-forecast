@@ -1,0 +1,16 @@
+{
+  "display_name": "Ирина",
+  "email": "irinateb49@gmail.com",
+  "avatar_letter": "И",
+  "favorites": [],
+  "recently_viewed": [],
+  "notifications": {
+    "price_alerts": true,
+    "news_digest": false,
+    "ipo_reminders": true,
+    "email_notifications": false
+  },
+  "theme": "dark",
+  "language": "ru",
+  "auth_token": "MDE5ZDkxZjktMDEzZS03YjBiLTk0MjItYjA1NmQ4YTJiOThlOjAzMGEzNzRiLTQ0YTgtNDZkOS1iMGE1LWQ2YzBkNGZjMTI0Yw=="
+}

@@ -1,0 +1,131 @@
+{
+  "irinateb49@gmail.com": {
+    "profile": {
+      "display_name": "Ирина",
+      "email": "irinateb49@gmail.com",
+      "avatar_letter": "И",
+      "favorites": [
+        "YDEX"
+      ],
+      "recently_viewed": [
+        "LKOH",
+        "TATN",
+        "GMKN",
+        "NVTK",
+        "CHMF",
+        "GAZP",
+        "SBER"
+      ],
+      "notifications": {
+        "price_alerts": true,
+        "news_digest": false,
+        "ipo_reminders": true,
+        "email_notifications": false
+      },
+      "theme": "dark",
+      "language": "ru",
+      "auth_token": "",
+      "gigachat_auth_key": "MDE5ZDkxZjktMDEzZS03YjBiLTk0MjItYjA1NmQ4YTJiOThlOjAzMGEzNzRiLTQ0YTgtNDZkOS1iMGE1LWQ2YzBkNGZjMTI0Yw==",
+      "investment_profile": {
+        "risk_level": "Умеренный",
+        "experience": "Новичок",
+        "goal": "Рост капитала",
+        "horizon": "1 год",
+        "favorite_sectors": [
+          "Банки",
+          "IT",
+          "Нефть и газ"
+        ],
+        "excluded_sectors": []
+      },
+      "financial_settings": {
+        "monthly_topup": 0,
+        "target_return": 15,
+        "max_drawdown": 10
+      },
+      "ai_settings": {
+        "strategy": "Сбалансированная",
+        "show_confidence": true,
+        "auto_recommendations": true,
+        "education_mode": true
+      },
+      "forecast_history": [],
+      "stats": {
+        "forecasts_count": 0,
+        "last_forecast_date": "",
+        "best_stock": "SBER",
+        "worst_stock": "SBER"
+      }
+    },
+    "portfolio": [
+      {
+        "secid": "SBER",
+        "quantity": 1,
+        "buy_price": 323.72,
+        "buy_date": "2026-05-17",
+        "comment": ""
+      },
+      {
+        "secid": "TATN",
+        "quantity": 5,
+        "buy_price": 604.2,
+        "buy_date": "2026-05-17",
+        "comment": ""
+      },
+      {
+        "secid": "LKOH",
+        "quantity": 2,
+        "buy_price": 5137.0,
+        "buy_date": "2026-05-17",
+        "comment": ""
+      },
+      {
+        "secid": "SNGS",
+        "quantity": 5,
+        "buy_price": 18.82,
+        "buy_date": "2026-05-30",
+        "comment": ""
+      }
+    ]
+  },
+  "ejnfj@yandex.ru": {
+    "profile": {
+      "display_name": "Алина",
+      "email": "ejnfj@yandex.ru",
+      "avatar_letter": "А",
+      "favorites": [],
+      "recently_viewed": [],
+      "notifications": {
+        "price_alerts": true,
+        "news_digest": false,
+        "ipo_reminders": true,
+        "email_notifications": false
+      },
+      "theme": "dark",
+      "language": "ru",
+      "auth_token": "",
+      "gigachat_auth_key": ""
+    },
+    "portfolio": []
+  },
+  "guest": {
+    "profile": {
+      "display_name": "Гость",
+      "email": "guest",
+      "avatar_letter": "Г",
+      "favorites": [],
+      "recently_viewed": [],
+      "notifications": {
+        "price_alerts": true,
+        "news_digest": false,
+        "ipo_reminders": true,
+        "email_notifications": false
+      },
+      "theme": "dark",
+      "language": "ru",
+      "auth_token": "",
+      "gigachat_auth_key": ""
+    },
+    "portfolio": []
+  }
+}
